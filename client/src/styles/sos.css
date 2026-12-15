@@ -1,0 +1,168 @@
+/* FULL SCREEN CONTAINER WITH ZERO SCROLL */
+.sos-overlay-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  box-sizing: border-box;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  z-index: 99999;
+}
+
+/* COMPACT CARD - FITS ONE SCREEN PERFECTLY */
+.sos-card-container {
+  background-color: #FFFFFF;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 24px;
+  padding: 20px 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+  border: 1px solid #E2E8F0;
+  text-align: center;
+}
+
+.sos-back-btn {
+  background: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 12px;
+  display: inline-block;
+  float: left;
+}
+
+.sos-title {
+  clear: both;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 4px 0;
+}
+
+.sos-subtitle {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0 0 16px 0;
+  line-height: 1.3;
+}
+
+/* SIDE BY SIDE BUTTONS (Saves Vertical Space) */
+.sos-action-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.sos-primary-btn {
+  flex: 1;
+  height: 42px;
+  background: #7C3AED;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.2);
+}
+
+.sos-secondary-btn {
+  flex: 1;
+  height: 42px;
+  background: #F1F5F9;
+  color: #334155;
+  border: 1px solid #CBD5E1;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sos-secondary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* COMPACT LOCATION BOX */
+.location-box {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.location-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #475569;
+}
+
+.location-row strong {
+  color: #0F172A;
+  font-family: monospace;
+}
+
+/* RED EMERGENCY TRIGGER BUTTON */
+.sos-trigger-alert-btn {
+  width: 100%;
+  height: 46px;
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.3);
+  margin-bottom: 16px;
+}
+
+/* HELPLINES */
+.sos-helplines {
+  border-top: 1px solid #F1F5F9;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sos-helplines span {
+  font-size: 10px;
+  font-weight: 700;
+  color: #94A3B8;
+  letter-spacing: 0.5px;
+}
+
+.helpline-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.helpline-link {
+  flex: 1;
+  padding: 8px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #1E293B;
+  font-size: 12px;
+  font-weight: 600;
+}
