@@ -35,7 +35,7 @@ export default function Incident() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:5000/incident", {
+      const response = await fetch("http://[https://she-shield-f6ym.onrender.com]/incident", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

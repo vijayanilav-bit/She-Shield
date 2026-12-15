@@ -17,18 +17,24 @@ export default function DangerMap() {
   const [incidents, setIncidents] = useState([]);
   const [userLocation, setUserLocation] = useState([13.0827, 80.2707]);
 
-  // Synced with Login.jsx ("user_name" + "emergency_contact")
   const getCurrentUserId = () => {
-    const name = (localStorage.getItem("user_name") || "guest").trim().toLowerCase();
-    const contact = (localStorage.getItem("emergency_contact") || "0000").trim();
-    return `${name}_${contact}`;
+    const storedUser = localStorage.getItem("user");
+    if (storedUser) {
+      try {
+        const parsed = JSON.parse(storedUser);
+        return parsed.email || parsed.id || parsed.name || storedUser;
+      } catch {
+        return storedUser;
+      }
+    }
+    return localStorage.getItem("userEmail") || localStorage.getItem("userName") || "guest_user";
   };
 
   const currentUserId = getCurrentUserId();
 
   const fetchIncidents = async () => {
     try {
-      const res = await fetch("http://localhost:5000/incident");
+      const res = await fetch("http://[https://she-shield-f6ym.onrender.com]/incident");
       const data = await res.json();
       setIncidents(data);
     } catch (error) {
@@ -50,7 +56,7 @@ export default function DangerMap() {
     if (!window.confirm("Do you want to delete your danger spot report?")) return;
 
     try {
-      const res = await fetch(`http://localhost:5000/incident/${incidentId}`, {
+      const res = await fetch(`http://[https://she-shield-f6ym.onrender.com]/incident/${incidentId}`, {
         method: "DELETE",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ userId: currentUserId }),
